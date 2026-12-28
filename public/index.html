@@ -27,7 +27,7 @@
     <!-- CSS -->
     <link rel="preload" as="image" href="assets/intro-bg.webp" media="(orientation: landscape)" />
     <link rel="preload" as="image" href="assets/intro-bg-mobile.webp" media="(orientation: portrait)" />
-    <link href="css/opening-intro.css?v=20261228d" rel="stylesheet" />
+    <link href="css/opening-intro.css?v=20261228o" rel="stylesheet" />
     <link href="css/style.css?v=20261228i" rel="stylesheet" />
     <link href="css/akses-cepat.css?v=20261228h" rel="stylesheet" />
     <link href="css/transisi.css?v=20261228k" rel="stylesheet" />
@@ -74,20 +74,19 @@
     </script>
 
     <!-- ==================== INTRO ==================== -->
-    <div class="opening-intro" id="openingIntro" role="presentation">
-        <div class="intro-panels" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-        <div class="intro-glow"></div>
-        <div class="intro-content">
-            <div class="intro-logos">
-                <img src="assets/logo-rpl5.webp" alt="Logo RPL 5">
-                <img src="assets/logo-smk.webp" alt="Logo SMK Informatika Sumedang">
-            </div>
-            <p class="intro-title" data-letters>RPL 5</p>
-            <span class="intro-line"></span>
-            <p class="intro-school" data-letters>SMK INFORMATIKA SUMEDANG</p>
-        </div>
-        <p class="intro-hint">Ketuk untuk lewati</p>
+    <div class="intro" id="openingIntro" role="presentation">
+  <canvas aria-hidden="true"></canvas>
+  <div class="isi">
+    <div class="cincin">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="jejak" cx="50" cy="50" r="48"/><circle class="garis" cx="50" cy="50" r="48"/></svg>
+      <div class="logo"><img src="assets/logo-rpl5.webp" alt="Logo RPL 5"><img src="assets/logo-smk.webp" alt="Logo SMK Informatika Sumedang"></div>
     </div>
+    <div class="judul"><h2 data-huruf="RPL 5" data-mulai=".8" data-jeda=".11"></h2><i class="kilau"></i></div>
+    <p class="sekolah" data-huruf="SMK INFORMATIKA SUMEDANG" data-mulai="1.45" data-jeda=".03"></p>
+    <div class="muat"><i></i><b>0%</b></div>
+  </div>
+  <span class="lewati">Ketuk untuk lewati</span>
+</div>
 
     <!-- ==================== BACKGROUND ==================== -->
     <canvas
@@ -6172,7 +6171,7 @@
 
 
     <!-- ==================== JAVASCRIPT ==================== -->
-    <script src="js/opening-intro.js?v=20261228m"></script>
+    <script src="js/opening-intro.js?v=20261228n"></script>
     <script src="js/webgl-background.js?v=20261228b"></script>
     <script src="js/particles-overlay.js?v=20261228b"></script>
     <script src="js/script.js?v=20261228m"></script>
