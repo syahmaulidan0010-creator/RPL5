@@ -348,7 +348,7 @@ document.addEventListener("DOMContentLoaded", () => {
     image.addEventListener("error", () => {
       if (!image.dataset.fallbackApplied) {
         image.dataset.fallbackApplied = "true";
-        image.src = "assets/class-photo.png";
+        image.src = "assets/class-photo.webp";
       }
     });
   });

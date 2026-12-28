@@ -4045,7 +4045,7 @@ body.loaded .page-loader {
       rgba(3, 12, 24, 0.14) 0%,
       rgba(3, 12, 24, 0.42) 100%
     ),
-    url("../assets/birthday-class-photo.png");
+    url("../assets/birthday-class-photo.webp");
   background-size: cover;
   background-position: center 43%;
   background-repeat: no-repeat;
@@ -5247,7 +5247,7 @@ body.loaded .page-loader {
         rgba(3, 13, 27, 0.48) 42%,
         rgba(3, 13, 27, 0.82) 100%
       ),
-      url("../assets/birthday-class-photo.png");
+      url("../assets/birthday-class-photo.webp");
     background-position: center center;
     background-size: cover;
   }
@@ -7235,3 +7235,6 @@ body.webgl-bg-active .glass-bg {
   .student-tools{flex-direction:column;align-items:stretch}
   .search-box{flex:none;width:100%;max-width:none}
 }
+
+/* Foto tanpa teks: hilangkan lapisan gelap */
+.activity-card::after,.gallery-item::after{display:none}

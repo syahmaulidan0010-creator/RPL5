@@ -36,12 +36,12 @@
         span.className = 'intro-char';
         span.textContent = ch;
         span.style.setProperty('--d', `${delay.toFixed(2)}s`);
-        delay += el.classList.contains('intro-title') ? 0.16 : 0.06;
+        delay += el.classList.contains('intro-title') ? 0.11 : 0.035;
         wrap.append(span);
       });
       el.append(wrap);
     });
-    delay += 0.3;
+    delay += 0.15;
   });
 
   document.body.classList.add('intro-active');
@@ -55,5 +55,5 @@
   };
   intro.addEventListener('click', close);
   addEventListener('keydown', close, { once: true });
-  setTimeout(close, (delay + 1.4) * 1000);
+  setTimeout(close, (delay + 0.8) * 1000);
 })();

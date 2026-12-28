@@ -22,10 +22,10 @@
   function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
 
   function particleCount() {
-    if (width < 420) return 1700;
-    if (width < 800) return 2500;
-    if (width < 1200) return 3400;
-    return 4600;
+    if (width < 420) return 600;
+    if (width < 800) return 1000;
+    if (width < 1200) return 2200;
+    return 3000;
   }
 
   function starCount() {

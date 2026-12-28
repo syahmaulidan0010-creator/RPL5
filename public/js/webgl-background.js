@@ -10,6 +10,12 @@
   var canvas = document.getElementById("webglBg");
   if (!canvas) return;
 
+  // Di HP / mode hemat gerak, latar WebGL dimatikan agar website lebih ringan.
+  if (window.matchMedia("(max-width: 900px), (prefers-reduced-motion: reduce)").matches) {
+    canvas.style.display = "none";
+    return;
+  }
+
   // antialias dimatikan: shader ini gradient blob penuh layar tanpa tepi geometri,
   // jadi AA tidak menambah kualitas visual tapi menambah beban GPU (terutama mobile).
   var gl = canvas.getContext("webgl", { alpha: true, antialias: false, premultipliedAlpha: true, powerPreference: "low-power" }) ||

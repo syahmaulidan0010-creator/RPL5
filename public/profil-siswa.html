@@ -21,9 +21,9 @@
     <nav class="navbar container" aria-label="Navigasi utama">
       <a class="brand" href="index.html#home" aria-label="Beranda RPL 5">
         <span class="brand-logos">
-          <img src="assets/logo-rpl5.png" alt="Logo RPL 5" class="brand-logo-rpl">
+          <img src="assets/logo-rpl5.webp" alt="Logo RPL 5" class="brand-logo-rpl">
           <span class="brand-logo-divider" aria-hidden="true"></span>
-          <img src="assets/logo-smk.png" alt="Logo SMK Informatika Sumedang" class="brand-logo-smk">
+          <img src="assets/logo-smk.webp" alt="Logo SMK Informatika Sumedang" class="brand-logo-smk">
         </span>
         <span>RPL 5</span>
       </a>
@@ -64,7 +64,7 @@
       }
 
       const instagram = student.instagram
-        ? `<a class="detail-instagram" href="${student.instagram}" target="_blank" rel="noopener noreferrer"><img src="assets/instagram-icon.png" alt="" aria-hidden="true"><span>Buka Instagram</span></a>`
+        ? `<a class="detail-instagram" href="${student.instagram}" target="_blank" rel="noopener noreferrer"><img src="assets/instagram-icon.webp" alt="" aria-hidden="true"><span>Buka Instagram</span></a>`
         : '';
 
       const empty = value => value && value.trim() ? value : 'Belum diisi';
@@ -75,7 +75,7 @@
       root.innerHTML = `
         <section class="detail-hero">
           <div class="detail-photo-card">
-            <img src="${student.image}" alt="Foto ${student.name}" onerror="this.src='assets/class-photo.png'">
+            <img src="${student.image}" alt="Foto ${student.name}" onerror="this.src='assets/class-photo.webp'">
             <span class="detail-photo-number">${student.id}</span>
             <div class="detail-photo-caption"><span>RPL 5 · BIODATA SISWA</span><strong>${student.name}</strong></div>
           </div>
@@ -214,7 +214,7 @@
         syncPlayer();
       });
       cover?.addEventListener('error', () => {
-        cover.src = 'assets/class-photo.png';
+        cover.src = 'assets/class-photo.webp';
       });
 
       const goToStudent = direction => {
