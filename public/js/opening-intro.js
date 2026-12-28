@@ -21,7 +21,7 @@
     return;
   }
 
-  let delay = 0.25;
+  let delay = 0.45;
   intro.querySelectorAll('[data-letters]').forEach(el => {
     const text = el.textContent.trim();
     el.setAttribute('aria-label', text);
@@ -36,7 +36,7 @@
         span.className = 'intro-char';
         span.textContent = ch;
         span.style.setProperty('--d', `${delay.toFixed(2)}s`);
-        delay += el.classList.contains('intro-title') ? 0.11 : 0.035;
+        delay += el.classList.contains('intro-title') ? 0.09 : 0.03;
         wrap.append(span);
       });
       el.append(wrap);
@@ -51,9 +51,9 @@
     closed = true;
     intro.classList.add('is-closing');
     document.body.classList.remove('intro-active');
-    setTimeout(() => intro.classList.add('is-closed'), 1100);
+    setTimeout(() => intro.classList.add('is-closed'), 1350);
   };
   intro.addEventListener('click', close);
   addEventListener('keydown', close, { once: true });
-  setTimeout(close, (delay + 0.8) * 1000);
+  setTimeout(close, (delay + 1) * 1000);
 })();
