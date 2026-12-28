@@ -1,0 +1,31 @@
+/* Perpindahan antar halaman yang halus */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:hal-keluar .28s ease both}
+::view-transition-new(root){animation:hal-masuk .45s cubic-bezier(.16,1,.3,1) both}
+@keyframes hal-keluar{to{opacity:0;transform:translateY(-14px)}}
+@keyframes hal-masuk{from{opacity:0;transform:translateY(22px)}}
+
+/* Sentuhan halus pada tombol dan tab */
+.filter-btn,.filter-button,.btn,.nav-menu a,.back-top,.detail-back{transition:background-color .3s,color .3s,border-color .3s,box-shadow .3s,translate .3s,scale .2s,opacity .3s}
+.filter-btn:active,.filter-button:active,.btn:active,.detail-back:active{scale:.95}
+@media (max-width:900px){
+  .nav-menu a{opacity:0;translate:0 -8px}
+  .nav-menu.open a{opacity:1;translate:none}
+  .nav-menu.open a:nth-child(2){transition-delay:.03s}.nav-menu.open a:nth-child(3){transition-delay:.06s}.nav-menu.open a:nth-child(4){transition-delay:.09s}
+  .nav-menu.open a:nth-child(5){transition-delay:.12s}.nav-menu.open a:nth-child(6){transition-delay:.15s}.nav-menu.open a:nth-child(7){transition-delay:.18s}
+  .nav-menu.open a:nth-child(8){transition-delay:.21s}.nav-menu.open a:nth-child(9){transition-delay:.24s}
+}
+
+/* Ikon media sosial */
+.sosmed{display:inline-grid!important;margin:0!important;place-items:center;flex:none;width:34px;height:34px;border-radius:11px;box-shadow:0 8px 16px -10px rgba(0,0,0,.7);transition:translate .3s cubic-bezier(.2,.9,.3,1.6),rotate .3s,scale .3s}
+.sosmed::before{content:"";display:block;width:58%;height:58%;background:#fff;-webkit-mask:var(--logo) center/contain no-repeat;mask:var(--logo) center/contain no-repeat}
+.sosmed-ig{--logo:url("../assets/sosmed/instagram.svg");background:linear-gradient(45deg,#feda75,#fa7e1e 25%,#d62976 55%,#962fbf 78%,#4f5bd5)}
+.sosmed-tt{--logo:url("../assets/sosmed/tiktok.svg");background:#010101}
+.sosmed-gm{--logo:url("../assets/sosmed/gmail.svg");background:#fff}
+.sosmed-gm::before{background:#ea4335}
+a:hover>.sosmed,a:focus-visible>.sosmed,a:hover strong>.sosmed{translate:0 -3px;rotate:-6deg;scale:1.1}
+.social-icon .sosmed,.quiz-social-link .sosmed{width:100%;height:100%;border-radius:inherit}
+.social-icon,.quiz-social-link{overflow:hidden;padding:0}
+.instagram-mark.sosmed{width:24px;height:24px;border-radius:8px}
+
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}.sosmed,.nav-menu a{transition:none!important}}

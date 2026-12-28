@@ -3686,7 +3686,7 @@ body.loaded .page-loader {
   width: 86%;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: url("../assets/vinyl-player.png") center / contain no-repeat;
+  background: url("../assets/vinyl-player.webp") center / contain no-repeat;
   box-shadow: 0 18px 35px rgba(0, 0, 0, 0.42);
   animation: vinylSpin 7s linear infinite;
   animation-play-state: paused;

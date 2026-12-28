@@ -9,6 +9,7 @@
   <link rel="icon" href="assets/favicon.ico" sizes="any">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/extra-pages.css">
+    <link href="css/transisi.css?v=20261228k" rel="stylesheet" />
 </head>
 <body>
   <canvas id="webglBg" data-theme="light" aria-hidden="true"></canvas>
@@ -64,7 +65,7 @@
       }
 
       const instagram = student.instagram
-        ? `<a class="detail-instagram" href="${student.instagram}" target="_blank" rel="noopener noreferrer"><img src="assets/instagram-icon.webp" alt="" aria-hidden="true"><span>Buka Instagram</span></a>`
+        ? `<a class="detail-instagram" href="${student.instagram}" target="_blank" rel="noopener noreferrer"><span class="sosmed sosmed-ig" aria-hidden="true"></span><span>Buka Instagram</span></a>`
         : '';
 
       const empty = value => value && value.trim() ? value : 'Belum diisi';
@@ -229,5 +230,6 @@
       syncPlayer();
     })();
   </script>
+    <script src="js/transisi.js?v=20261228i"></script>
 </body>
 </html>
