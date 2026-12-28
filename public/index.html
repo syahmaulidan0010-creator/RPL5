@@ -31,9 +31,10 @@
     <link rel="preload" as="image" href="assets/intro-bg.webp" media="(orientation: landscape)" />
     <link rel="preload" as="image" href="assets/intro-bg-mobile.webp" media="(orientation: portrait)" />
     <link href="css/opening-intro.css?v=20261228d" rel="stylesheet" />
-    <link href="css/style.css?v=20261228b" rel="stylesheet" />
+    <link href="css/style.css?v=20261228e" rel="stylesheet" />
 
     <!-- Style khusus tiap mini-game RPL5 Arcade (folder terpisah) -->
+    <link href="css/akses-cepat.css?v=20261228e" rel="stylesheet" />
     <link href="games/arcade-core/arcade-core.css?v=20260926-6" rel="stylesheet" />
     <link href="games/quiz-game.css?v=20260927-11-10" rel="stylesheet" />
     <link href="games/arcade-v4.css?v=20260926-4" rel="stylesheet" />
@@ -703,22 +704,19 @@
             <div class="container">
 
                 <!-- Quick Links -->
-                <div aria-label="Akses cepat informasi kelas" class="class-quick-links reveal">
-                    <div class="class-quick-heading">
-                        <strong>Akses cepat</strong>
-                        <small>Informasi harian kelas</small>
-                    </div>
-                    <a class="class-quick-link" href="index-piket.html">
-                        <span class="class-quick-index">01</span>
-                        <span class="class-quick-copy"><strong>Jadwal Piket</strong><small>Giliran bersih-bersih kelas</small></span>
-                        <span class="class-quick-arrow">&rarr;</span>
-                    </a>
-                    <a class="class-quick-link" href="index-pelajaran.html">
-                        <span class="class-quick-index">02</span>
-                        <span class="class-quick-copy"><strong>Jadwal Pelajaran</strong><small>Mata pelajaran tiap hari</small></span>
-                        <span class="class-quick-arrow">&rarr;</span>
-                    </a>
-                </div>
+                <div class="qa" aria-label="Akses cepat informasi kelas">
+  <p class="qa-head"><strong>Akses cepat</strong><small>Informasi harian kelas</small></p>
+  <div class="qa-grid">
+    <a class="qa-card" href="index-piket.html">
+      <span class="qa-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 3 12.5 9.5M9 8l7 7-4 6c-4 0-8-4-9-9zM7.5 14.5 10 17"/></svg></span>
+      <span class="qa-text"><b>Jadwal Piket</b><span>Giliran bersih-bersih kelas</span></span>
+    </a>
+    <a class="qa-card" href="index-pelajaran.html">
+      <span class="qa-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3 5v13c4-.5 7 0 9 1.5 2-1.500 5-2 9-1.500V5c-4-.500-7 0-9 1.5zM12 6.5v13"/></svg></span>
+      <span class="qa-text"><b>Jadwal Pelajaran</b><span>Mata pelajaran tiap hari</span></span>
+    </a>
+  </div>
+</div>
 
 
                 <!-- Section Heading -->
@@ -7315,5 +7313,6 @@
     <script src="games/learning-lab.js?v=20260927-2"></script>
     <script src="games/quiz-game.js?v=20260927-8"></script>
 
+    <script src="js/akses-cepat.js?v=20261228e"></script>
 </body>
 </html>

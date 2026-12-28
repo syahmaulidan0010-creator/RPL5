@@ -7221,14 +7221,6 @@ body.webgl-bg-active .glass-bg {
 }
 
 /* ===== Perbaikan tampilan ===== */
-.class-quick-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-bottom:48px}
-.class-quick-heading{grid-column:1/-1;display:flex;flex-direction:column}
-.class-quick-heading small{color:#8895a5}
-.class-quick-link{display:flex;align-items:center;gap:14px;padding:18px 20px;background:#fff;border:1px solid var(--line);border-radius:18px;color:var(--ink);transition:transform .2s,box-shadow .2s}
-.class-quick-link:hover,.class-quick-link:focus-visible{transform:translateY(-3px);box-shadow:0 14px 30px rgba(11,31,58,.12)}
-.class-quick-index{font-weight:800;color:#4d78c9}
-.class-quick-copy{display:flex;flex-direction:column;flex:1}
-.class-quick-copy small{color:#8895a5}
 .student-heading h3,.profile-info h1{text-transform:capitalize}
 @media (min-width:901px){#gallery .gallery-item:nth-child(4){grid-column:span 2}}
 @media (max-width:760px){
