@@ -4,32 +4,27 @@
 .qa-head{margin:0 0 16px}
 .qa-head strong{display:block;font-size:1.25rem}
 .qa-head small{color:#718096;font-size:.9rem}
-.qa-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
-.qa-card{--a:#4f8cff;--b:#7fe3ff;position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;gap:18px;min-height:128px;padding:24px;box-sizing:border-box;border-radius:24px;color:#fff;text-decoration:none;
-  background:linear-gradient(135deg,#0b1f3a 0%,#163a6b 100%);box-shadow:0 14px 30px -14px rgba(11,31,58,.55);
-  transition:translate .35s cubic-bezier(.2,.9,.3,1.3),box-shadow .35s,scale .2s}
-.qa-card:nth-child(2){--a:#8b6dff;--b:#ff9ad5;background:linear-gradient(135deg,#171442 0%,#3b2a78 100%)}
-.qa-card::before{content:"";position:absolute;z-index:-1;width:220px;height:220px;right:-70px;top:-90px;border-radius:50%;background:radial-gradient(circle,var(--a),transparent 70%);opacity:.55;transition:transform .6s}
-.qa-card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.18) 50%,transparent 60%);transform:translateX(-110%)}
-.qa-card:hover,.qa-card:focus-visible{translate:0 -6px;box-shadow:0 24px 40px -16px rgba(11,31,58,.65)}
-.qa-card:focus-visible{outline:3px solid var(--a);outline-offset:3px}
-.qa-card:active{scale:.97}
-.qa-card:hover::before{transform:scale(1.35)}
-.qa-card:hover::after{transform:translateX(110%);transition:transform .8s}
-.qa-icon{flex:none;display:grid;place-items:center;width:64px;height:64px;border-radius:20px;background:linear-gradient(135deg,var(--a),var(--b));color:#0b1f3a;transition:rotate .35s}
-.qa-card:hover .qa-icon{rotate:-8deg}
-.qa-icon svg{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.qa-text b{display:block;font-size:1.2rem;margin-bottom:4px}
-.qa-text span{display:block;font-size:.88rem;line-height:1.5;color:#c6d4ee}
+.qa-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.qa-card{position:relative;display:flex;flex-direction:column;overflow:hidden;background:#fff;border:1px solid #d6e4ff;border-radius:24px;color:#0b1f3a;text-decoration:none;box-shadow:0 16px 36px -20px rgba(29,78,216,.45);
+  transition:translate .35s cubic-bezier(.2,.9,.3,1.3),box-shadow .35s,scale .2s,border-color .35s}
+.qa-card:hover,.qa-card:focus-visible{translate:0 -6px;border-color:#2563eb;box-shadow:0 26px 44px -20px rgba(29,78,216,.6)}
+.qa-card:focus-visible{outline:3px solid #2563eb;outline-offset:3px}
+.qa-card:active{scale:.98}
+.qa-photo{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#dbe7ff}
+.qa-photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.16,1,.3,1)}
+.qa-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(37,99,235,.08) 40%,rgba(29,78,216,.55))}
+.qa-card:hover .qa-photo img{transform:scale(1.08)}
+.qa-text{position:relative;display:block;padding:20px 22px 24px}
+.qa-text::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#1d4ed8,#60a5fa);transform:scaleX(.18);transform-origin:left;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.qa-card:hover .qa-text::before,.qa-card:focus-visible .qa-text::before{transform:scaleX(1)}
+.qa-text b{display:block;font-size:1.25rem;color:#1d4ed8;margin-bottom:4px}
+.qa-text span{display:block;font-size:.9rem;line-height:1.5;color:#51647f}
 
 /* animasi masuk */
 .qa.siap .qa-head,.qa.siap .qa-card{opacity:0}
 .qa.tampil .qa-head{animation:qa-naik .6s ease forwards}
 .qa.tampil .qa-card{animation:qa-masuk .9s cubic-bezier(.2,.9,.25,1.2) .15s forwards}
 .qa.tampil .qa-card:nth-child(2){animation-delay:.33s}
-.qa.tampil .qa-icon{animation:qa-pop .7s cubic-bezier(.2,.9,.3,1.6) .55s both}
-.qa.tampil .qa-card:nth-child(2) .qa-icon{animation-delay:.73s}
 @keyframes qa-naik{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 @keyframes qa-masuk{from{opacity:0;transform:perspective(800px) translateY(48px) rotateX(-28deg) scale(.92)}to{opacity:1;transform:none}}
-@keyframes qa-pop{from{transform:scale(0) rotate(-40deg)}to{transform:none}}
-@media (prefers-reduced-motion:reduce){.qa.siap .qa-head,.qa.siap .qa-card{opacity:1;animation:none}.qa .qa-icon{animation:none!important}}
+@media (prefers-reduced-motion:reduce){.qa.siap .qa-head,.qa.siap .qa-card{opacity:1;animation:none}}
