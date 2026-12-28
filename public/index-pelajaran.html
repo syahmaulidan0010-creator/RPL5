@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B1F3A">
+  <title>Jadwal Pelajaran - RPL 5</title>
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/extra-pages.css">
+</head>
+<body>
+  <canvas id="webglBg" data-theme="light" aria-hidden="true"></canvas>
+
+  <div class="glass-bg" aria-hidden="true">
+    <div class="glass-blob glass-blob-1"></div>
+    <div class="glass-blob glass-blob-2"></div>
+    <div class="glass-blob glass-blob-3"></div>
+    <div class="glass-blob glass-blob-4"></div>
+    <div class="glass-pane glass-pane-1"></div>
+    <div class="glass-pane glass-pane-2"></div>
+  </div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="index.html#home" aria-label="Beranda RPL 5" onclick="try{sessionStorage.setItem('rpl5-returning-from-page','1')}catch{}">
+        <span class="brand-logos">
+          <img src="assets/logo-rpl5.png" alt="Logo RPL 5" class="brand-logo-rpl">
+          <span class="brand-logo-divider" aria-hidden="true"></span>
+          <img src="assets/logo-smk.png" alt="Logo SMK Informatika Sumedang" class="brand-logo-smk">
+        </span>
+        <span>RPL 5</span>
+      </a>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="index.html#home" onclick="try{sessionStorage.setItem('rpl5-returning-from-page','1')}catch{}">Beranda</a>
+        <a href="index.html#about" onclick="try{sessionStorage.setItem('rpl5-returning-from-page','1')}catch{}">Tentang</a>
+        <a href="index.html#students" onclick="try{sessionStorage.setItem('rpl5-returning-from-page','1')}catch{}">Siswa</a>
+        <a href="index-piket.html">Jadwal Piket</a>
+        <a href="index-pelajaran.html">Jadwal Pelajaran</a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="page-detail">
+    <div class="detail-shell">
+      <a class="detail-back" href="index.html#about" onclick="try{sessionStorage.setItem('rpl5-returning-from-page','1')}catch{}">Kembali ke Tentang</a>
+
+      <section class="section-heading reveal" style="margin-top:28px;">
+        <div>
+          <p class="eyebrow">INFORMASI KELAS</p>
+          <h1 style="font:800 clamp(2.4rem,6vw,5rem)/.96 Manrope;letter-spacing:-.065em;color:var(--navy-900);margin:0;">
+            Jadwal Pelajaran
+          </h1>
+        </div>
+        <p class="schedule-intro">
+          Jadwal kelas X.R-5 (RPL 5) berdasarkan data jadwal mata pelajaran SMK Informatika Sumedang
+        </p>
+      </section>
+
+      <div class="schedule-table-wrap">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Hari</th>
+              <th>Jam</th>
+              <th>Mata Pelajaran</th>
+              <th>Guru</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- SENIN -->
+            <tr>
+              <td>Senin</td>
+              <td>06.30 - 07.15</td>
+              <td>Upacara Senin Pagi</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>Senin</td>
+              <td>07.15 - 08.00</td>
+              <td>Ilmu Pengetahuan Alam dan Sosial</td>
+              <td>Sinta Setianti, S.Pd., M.Si.</td>
+            </tr>
+            <tr>
+              <td>Senin</td>
+              <td>08.00 - 08.45</td>
+              <td>Ilmu Pengetahuan Alam dan Sosial</td>
+              <td>Sinta Setianti, S.Pd., M.Si.</td>
+            </tr>
+            <tr>
+              <td>Senin</td>
+              <td>08.45 - 09.30</td>
+              <td>Ilmu Pengetahuan Alam dan Sosial</td>
+              <td>Sinta Setianti, S.Pd., M.Si.</td>
+            </tr>
+            <tr>
+              <td>Senin</td>
+              <td>09.30 - 09.50</td>
+              <td>Istirahat</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>Senin</td>
+              <td>09.50 - 10.35</td>
+              <td>Matematika</td>
+              <td>Rita Gustina, S.Pd.</td>
+            </tr>
+            <tr>
+              <td>Senin</td>
+              <td>10.35 - 11.20</td>
+              <td>Matematika</td>
+              <td>Rita Gustina, S.Pd.</td>
+            </tr>
+            <tr>
+              <td>Senin</td>
+              <td>11.20 - 12.05</td>
+              <td>Bahasa Inggris</td>
+              <td>Apep Wahyudin, S.S., M.Kom</td>
+            </tr>
+            <tr>
+              <td>Senin</td>
+              <td>12.05 - 12.35</td>
+              <td>Istirahat Shalat Dzuhur</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>Senin</td>
+              <td>12.35 - 13.20</td>
+              <td>Bahasa Inggris</td>
+              <td>Apep Wahyudin, S.S., M.Kom</td>
+            </tr>
+            <tr>
+              <td>Senin</td>
+              <td>13.20 - 14.05</td>
+              <td>Bahasa Inggris</td>
+              <td>Apep Wahyudin, S.S., M.Kom</td>
+            </tr>
+            <tr>
+              <td>Senin</td>
+              <td>14.05 - 14.50</td>
+              <td>Bahasa Inggris</td>
+              <td>Apep Wahyudin, S.S., M.Kom</td>
+            </tr>
+
+            <!-- SELASA -->
+            <tr>
+              <td>Selasa</td>
+              <td>06.30 - 07.15</td>
+              <td>Pendidikan Agama &amp; Budi Pekerti</td>
+              <td>Arif Zaenudin, S.Pd.I.</td>
+            </tr>
+            <tr>
+              <td>Selasa</td>
+              <td>07.15 - 08.00</td>
+              <td>Pendidikan Agama &amp; Budi Pekerti</td>
+              <td>Arif Zaenudin, S.Pd.I.</td>
+            </tr>
+            <tr>
+              <td>Selasa</td>
+              <td>08.00 - 08.45</td>
+              <td>Pendidikan Agama &amp; Budi Pekerti</td>
+              <td>Arif Zaenudin, S.Pd.I.</td>
+            </tr>
+            <tr>
+              <td>Selasa</td>
+              <td>08.45 - 09.30</td>
+              <td>Simulasi dan Komunikasi Digital</td>
+              <td>Otong Sudrajat, S.Kom.</td>
+            </tr>
+            <tr>
+              <td>Selasa</td>
+              <td>09.30 - 09.50</td>
+              <td>Istirahat</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>Selasa</td>
+              <td>09.50 - 10.35</td>
+              <td>Simulasi dan Komunikasi Digital</td>
+              <td>Otong Sudrajat, S.Kom.</td>
+            </tr>
+            <tr>
+              <td>Selasa</td>
+              <td>10.35 - 11.20</td>
+              <td>Programan Dasar</td>
+              <td>Siti Nurlaela, S.Kom.</td>
+            </tr>
+            <tr>
+              <td>Selasa</td>
+              <td>11.20 - 12.05</td>
+              <td>Programan Dasar</td>
+              <td>Siti Nurlaela, S.Kom.</td>
+            </tr>
+            <tr>
+              <td>Selasa</td>
+              <td>12.05 - 12.35</td>
+              <td>Istirahat Shalat Dzuhur</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>Selasa</td>
+              <td>12.35 - 13.20</td>
+              <td>Programan Dasar</td>
+              <td>Siti Nurlaela, S.Kom.</td>
+            </tr>
+            <tr>
+              <td>Selasa</td>
+              <td>13.20 - 14.05</td>
+              <td>Informatika</td>
+              <td>Ade Rizal Fauzi, S.Kom.</td>
+            </tr>
+            <tr>
+              <td>Selasa</td>
+              <td>14.05 - 14.50</td>
+              <td>Informatika</td>
+              <td>Ade Rizal Fauzi, S.Kom.</td>
+            </tr>
+
+            <!-- RABU -->
+            <tr>
+              <td>Rabu</td>
+              <td>06.30 - 07.15</td>
+              <td>Programan Dasar</td>
+              <td>Siti Nurlaela, S.Kom.</td>
+            </tr>
+            <tr>
+              <td>Rabu</td>
+              <td>07.15 - 08.00</td>
+              <td>Programan Dasar</td>
+              <td>Siti Nurlaela, S.Kom.</td>
+            </tr>
+            <tr>
+              <td>Rabu</td>
+              <td>08.00 - 08.45</td>
+              <td>Programan Dasar</td>
+              <td>Siti Nurlaela, S.Kom.</td>
+            </tr>
+            <tr>
+              <td>Rabu</td>
+              <td>08.45 - 09.30</td>
+              <td>Pendidikan Jasmani, Olahraga, dan Kesehatan</td>
+              <td>H. Yusep Mulyana, M.Pd.</td>
+            </tr>
+            <tr>
+              <td>Rabu</td>
+              <td>09.30 - 09.50</td>
+              <td>Istirahat</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>Rabu</td>
+              <td>09.50 - 10.35</td>
+              <td>Pendidikan Jasmani, Olahraga, dan Kesehatan</td>
+              <td>H. Yusep Mulyana, M.Pd.</td>
+            </tr>
+            <tr>
+              <td>Rabu</td>
+              <td>10.35 - 11.20</td>
+              <td>Pendidikan Jasmani, Olahraga, dan Kesehatan</td>
+              <td>H. Yusep Mulyana, M.Pd.</td>
+            </tr>
+            <tr>
+              <td>Rabu</td>
+              <td>11.20 - 12.05</td>
+              <td>Matematika</td>
+              <td>Rita Gustina, S.Pd.</td>
+            </tr>
+            <tr>
+              <td>Rabu</td>
+              <td>12.05 - 12.35</td>
+              <td>Istirahat Shalat Dzuhur</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>Rabu</td>
+              <td>12.35 - 13.20</td>
+              <td>Matematika</td>
+              <td>Rita Gustina, S.Pd.</td>
+            </tr>
+            <tr>
+              <td>Rabu</td>
+              <td>13.20 - 14.05</td>
+              <td>Koding dan Kecerdasan Atificial</td>
+              <td>Agung Arisyandi, S.Kom.</td>
+            </tr>
+            <tr>
+              <td>Rabu</td>
+              <td>14.05 - 14.50</td>
+              <td>Koding dan Kecerdasan Atificial</td>
+              <td>Agung Arisyandi, S.Kom.</td>
+            </tr>
+
+            <!-- KAMIS -->
+            <tr>
+              <td>Kamis</td>
+              <td>06.30 - 07.15</td>
+              <td>Pengembangan Perangkat Lunak dan Gim</td>
+              <td>Tita Sri Yulianti, S.Kom.</td>
+            </tr>
+            <tr>
+              <td>Kamis</td>
+              <td>07.15 - 08.00</td>
+              <td>Pengembangan Perangkat Lunak dan Gim</td>
+              <td>Tita Sri Yulianti, S.Kom.</td>
+            </tr>
+            <tr>
+              <td>Kamis</td>
+              <td>08.00 - 08.45</td>
+              <td>Pengembangan Perangkat Lunak dan Gim</td>
+              <td>Tita Sri Yulianti, S.Kom.</td>
+            </tr>
+            <tr>
+              <td>Kamis</td>
+              <td>08.45 - 09.30</td>
+              <td>Ilmu Pengetahuan Alam dan Sosial</td>
+              <td>Sinta Setianti, S.Pd., M.Si.</td>
+            </tr>
+            <tr>
+              <td>Kamis</td>
+              <td>09.30 - 09.50</td>
+              <td>Istirahat</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>Kamis</td>
+              <td>09.50 - 10.35</td>
+              <td>Ilmu Pengetahuan Alam dan Sosial</td>
+              <td>Sinta Setianti, S.Pd., M.Si.</td>
+            </tr>
+            <tr>
+              <td>Kamis</td>
+              <td>10.35 - 11.20</td>
+              <td>Ilmu Pengetahuan Alam dan Sosial</td>
+              <td>Sinta Setianti, S.Pd., M.Si.</td>
+            </tr>
+            <tr>
+              <td>Kamis</td>
+              <td>11.20 - 12.05</td>
+              <td>Seni Budaya</td>
+              <td>Winiar Yuliyani, S.Sn.</td>
+            </tr>
+            <tr>
+              <td>Kamis</td>
+              <td>12.05 - 12.35</td>
+              <td>Istirahat Shalat Dzuhur</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>Kamis</td>
+              <td>12.35 - 13.20</td>
+              <td>Seni Budaya</td>
+              <td>Winiar Yuliyani, S.Sn.</td>
+            </tr>
+            <tr>
+              <td>Kamis</td>
+              <td>13.20 - 14.05</td>
+              <td>Pendidikan Pancasila</td>
+              <td>Lisna Fujinny, S.Sos.</td>
+            </tr>
+            <tr>
+              <td>Kamis</td>
+              <td>14.05 - 14.50</td>
+              <td>Pendidikan Pancasila</td>
+              <td>Lisna Fujinny, S.Sos.</td>
+            </tr>
+
+            <!-- JUMAT -->
+            <tr>
+              <td>Jumat</td>
+              <td>06.30 - 07.10</td>
+              <td>Sholat Duha Berjamaah</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>Jumat</td>
+              <td>07.10 - 07.50</td>
+              <td>Pengembangan Perangkat Lunak dan Gim</td>
+              <td>Tita Sri Yulianti, S.Kom.</td>
+            </tr>
+            <tr>
+              <td>Jumat</td>
+              <td>07.50 - 08.30</td>
+              <td>Pengembangan Perangkat Lunak dan Gim</td>
+              <td>Tita Sri Yulianti, S.Kom.</td>
+            </tr>
+            <tr>
+              <td>Jumat</td>
+              <td>08.30 - 09.10</td>
+              <td>Pengembangan Perangkat Lunak dan Gim</td>
+              <td>Tita Sri Yulianti, S.Kom.</td>
+            </tr>
+            <tr>
+              <td>Jumat</td>
+              <td>09.10 - 09.30</td>
+              <td>Istirahat</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>Jumat</td>
+              <td>09.30 - 10.10</td>
+              <td>Sejarah Indonesia</td>
+              <td>Faradhila Fadhliyah, S.Pd</td>
+            </tr>
+            <tr>
+              <td>Jumat</td>
+              <td>10.10 - 10.50</td>
+              <td>Sejarah Indonesia</td>
+              <td>Faradhila Fadhliyah, S.Pd</td>
+            </tr>
+            <tr>
+              <td>Jumat</td>
+              <td>10.50 - 11.30</td>
+              <td>Bahasa Indonesia</td>
+              <td>Tita Aristia, S.Pd.</td>
+            </tr>
+            <tr>
+              <td>Jumat</td>
+              <td>11.30 - 12.30</td>
+              <td>Istirahat Salat Jumat</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>Jumat</td>
+              <td>12.30 - 13.10</td>
+              <td>Bahasa Indonesia</td>
+              <td>Tita Aristia, S.Pd.</td>
+            </tr>
+            <tr>
+              <td>Jumat</td>
+              <td>13.10 - 13.50</td>
+              <td>Bahasa Indonesia</td>
+              <td>Tita Aristia, S.Pd.</td>
+            </tr>
+            <tr>
+              <td>Jumat</td>
+              <td>13.50 - 14.30</td>
+              <td>Bahasa Indonesia</td>
+              <td>Tita Aristia, S.Pd.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4>
+      <p class="schedule-note">
+        siswa siswi wajib memasuki pelajaran kalo tidak di alfakan hahahaha dan jangan ada yang bolos sekolah
+      </p>
+      </h4>
+    </div>
+  </main>
+
+  <script src="js/webgl-background.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

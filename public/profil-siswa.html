@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B1F3A">
+  <meta name="description" content="Biodata siswa RPL 5 — SMK Informatika Sumedang.">
+  <title>Biodata Siswa — RPL 5</title>
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/extra-pages.css">
+</head>
+<body>
+  <canvas id="webglBg" data-theme="light" aria-hidden="true"></canvas>
+  <div class="glass-bg" aria-hidden="true">
+    <div class="glass-blob glass-blob-1"></div><div class="glass-blob glass-blob-2"></div>
+    <div class="glass-blob glass-blob-3"></div><div class="glass-blob glass-blob-4"></div>
+    <div class="glass-pane glass-pane-1"></div><div class="glass-pane glass-pane-2"></div>
+  </div>
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="index.html#home" aria-label="Beranda RPL 5">
+        <span class="brand-logos">
+          <img src="assets/logo-rpl5.png" alt="Logo RPL 5" class="brand-logo-rpl">
+          <span class="brand-logo-divider" aria-hidden="true"></span>
+          <img src="assets/logo-smk.png" alt="Logo SMK Informatika Sumedang" class="brand-logo-smk">
+        </span>
+        <span>RPL 5</span>
+      </a>
+      <div class="nav-menu" id="navMenu">
+        <a href="index.html#home">Beranda</a>
+        <a href="index.html#about">Tentang</a>
+        <a href="index.html#students">Siswa</a>
+        <a href="index-piket.html">Jadwal Piket</a>
+        <a href="index-pelajaran.html">Jadwal Pelajaran</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="page-detail">
+    <div class="detail-shell">
+      <a class="detail-back" href="index.html#students" onclick="try{sessionStorage.setItem('rpl5-returning-from-page','1')}catch{}">Kembali</a>
+      <div id="profileRoot" aria-live="polite"></div>
+    </div>
+  </main>
+
+  <script src="js/student-data.js"></script>
+  <script src="js/webgl-background.js"></script>
+  <script src="js/script.js"></script>
+  <script>
+    (function () {
+      const root = document.getElementById('profileRoot');
+      const list = window.RPL5_STUDENTS || [];
+      const params = new URLSearchParams(window.location.search);
+      const id = (params.get('id') || '01').padStart(2, '0');
+      const student = list.find(item => item.id === id) || list[0];
+
+      if (!student) {
+        root.innerHTML = '<section class="detail-card"><h1>Data siswa belum tersedia</h1><p class="schedule-intro">Silakan kembali ke halaman siswa.</p></section>';
+        return;
+      }
+
+      const instagram = student.instagram
+        ? `<a class="detail-instagram" href="${student.instagram}" target="_blank" rel="noopener noreferrer"><img src="assets/instagram-icon.png" alt="" aria-hidden="true"><span>Buka Instagram</span></a>`
+        : '';
+
+      const empty = value => value && value.trim() ? value : 'Belum diisi';
+      const bio = student.bio && student.bio.trim()
+        ? student.bio
+        : `Ini adalah halaman biodata ${student.name} dari kelas RPL 5. Data tambahan seperti hobi, cita-cita, keahlian, dan deskripsi diri dapat diisi kemudian.`;
+
+      root.innerHTML = `
+        <section class="detail-hero">
+          <div class="detail-photo-card">
+            <img src="${student.image}" alt="Foto ${student.name}" onerror="this.src='assets/class-photo.png'">
+            <span class="detail-photo-number">${student.id}</span>
+            <div class="detail-photo-caption"><span>RPL 5 · BIODATA SISWA</span><strong>${student.name}</strong></div>
+          </div>
+          <article class="detail-card">
+            <div class="detail-heading">
+              <p class="eyebrow">PROFIL SISWA ${student.id}</p>
+              <h1>${student.name}</h1>
+              <p class="detail-role">${student.role} · Rekayasa Perangkat Lunak · RPL 5</p>
+              ${instagram}
+            </div>
+            <div class="detail-grid">
+              <div class="detail-info"><span>Nama Lengkap</span><strong>${student.name}</strong></div>
+              <div class="detail-info"><span>Nomor</span><strong>${student.id}</strong></div>
+              <div class="detail-info"><span>Kelas</span><strong>RPL 5</strong></div>
+              <div class="detail-info"><span>Bidang</span><strong>${student.role}</strong></div>
+              <div class="detail-info"><span>Tempat Lahir</span><strong>${empty(student.birthPlace)}</strong></div>
+              <div class="detail-info"><span>Tanggal Lahir</span><strong>${empty(student.birthDate)}</strong></div>
+              <div class="detail-info"><span>Hobi</span><strong>${empty(student.hobby)}</strong></div>
+              <div class="detail-info"><span>Cita-cita</span><strong>${empty(student.dream)}</strong></div>
+              <div class="detail-info"><span>Keahlian</span><strong>${empty(student.skills)}</strong></div>
+              <div class="detail-info"><span>Instagram</span><strong>${student.instagram ? 'Tersedia' : 'Belum diisi'}</strong></div>
+            </div>
+            <div class="detail-description">
+              <h2>Tentang Saya</h2>
+              <p>${bio}</p>
+            </div>
+            <div class="vinyl-player profile-vinyl-player" id="profileVinylPlayer">
+              <div class="vinyl-disc-wrap">
+                <div aria-label="Piring musik ${student.audioTitle}" class="vinyl-disc" id="profileVinylDisc">
+                  <img alt="Cover ${student.name}" class="vinyl-center-photo" id="profileVinylCover" src="${student.image}">
+                  <div aria-hidden="true" class="vinyl-hole"></div>
+                </div>
+              </div>
+              <div class="vinyl-info">
+                <div class="vinyl-track-head">
+                  <div>
+                    <span class="audio-kicker">MUSIK PILIHAN</span>
+                    <h3 id="profilePlayerTitle">${student.audioTitle}</h3>
+                    <p id="profilePlayerSubtitle">${student.name} · RPL 5</p>
+                  </div>
+                </div>
+                <div class="vinyl-progress-row">
+                  <span id="profilePlayerCurrent">00:00</span>
+                  <span id="profilePlayerDuration">00:00</span>
+                </div>
+                <input aria-label="Kemajuan audio profil siswa" class="profile-audio-range" id="profilePlayerRange" max="0" min="0" step="0.1" type="range" value="0">
+                <div class="vinyl-controls profile-vinyl-controls">
+                  <button aria-label="Audio sebelumnya" id="profilePlayerPrev" type="button">
+                    <svg aria-hidden="true" class="spotify-skip-icon" viewbox="0 0 28 28"><rect height="18" rx="1.5" width="3" x="4" y="5"></rect><path d="M24 5.5 11 14l13 8.5V5.5Z"></path></svg>
+                  </button>
+                  <button aria-label="Putar audio" class="vinyl-main-play" id="profilePlayerPlay" type="button">
+                    <svg aria-hidden="true" class="spotify-play-icon" viewbox="0 0 28 28"><path d="M9 6.5v15l12-7.5-12-7.5Z"></path></svg>
+                  </button>
+                  <button aria-label="Audio berikutnya" id="profilePlayerNext" type="button">
+                    <svg aria-hidden="true" class="spotify-skip-icon" viewbox="0 0 28 28"><path d="M4 5.5v17L17 14 4 5.5Z"></path><rect height="18" rx="1.5" width="3" x="21" y="5"></rect></svg>
+                  </button>
+                </div>
+                <div aria-hidden="true" class="vinyl-equalizer"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+                <audio id="profilePlayerAudio" preload="metadata" src="${student.audio}"></audio>
+              </div>
+            </div>
+            <p class="student-profile-tip profile-player-tip">Tekan play untuk memutar lagu. Piring akan berputar mengikuti musik.</p>
+          </article>
+        </section>`;
+
+      document.title = `${student.name} — Biodata RPL 5`;
+
+      const player = document.getElementById('profileVinylPlayer');
+      const audio = document.getElementById('profilePlayerAudio');
+      const disc = document.getElementById('profileVinylDisc');
+      const play = document.getElementById('profilePlayerPlay');
+      const range = document.getElementById('profilePlayerRange');
+      const current = document.getElementById('profilePlayerCurrent');
+      const duration = document.getElementById('profilePlayerDuration');
+      const cover = document.getElementById('profileVinylCover');
+
+      const formatTime = value => {
+        if (!Number.isFinite(value)) return '00:00';
+        const mins = Math.floor(value / 60).toString().padStart(2, '0');
+        const secs = Math.floor(value % 60).toString().padStart(2, '0');
+        return `${mins}:${secs}`;
+      };
+
+      const updatePlayButton = playing => {
+        if (!play) return;
+        play.innerHTML = playing
+          ? '<svg aria-hidden="true" class="spotify-pause-icon" viewbox="0 0 28 28"><rect height="15" rx="1.4" width="4" x="7" y="6.5"></rect><rect height="15" rx="1.4" width="4" x="17" y="6.5"></rect></svg>'
+          : '<svg aria-hidden="true" class="spotify-play-icon" viewbox="0 0 28 28"><path d="M9 6.5v15l12-7.5-12-7.5Z"></path></svg>';
+        play.setAttribute('aria-label', playing ? 'Jeda audio' : 'Putar audio');
+        play.classList.toggle('is-playing', playing);
+      };
+
+      const syncPlayer = () => {
+        if (!audio) return;
+        const total = Number.isFinite(audio.duration) ? audio.duration : 0;
+        const now = Number.isFinite(audio.currentTime) ? audio.currentTime : 0;
+        if (range) {
+          range.max = String(total);
+          range.value = String(now);
+          range.style.setProperty('--player-progress', `${total ? (now / total) * 100 : 0}%`);
+        }
+        if (current) current.textContent = formatTime(now);
+        if (duration) duration.textContent = formatTime(total);
+      };
+
+      audio?.addEventListener('loadedmetadata', syncPlayer);
+      audio?.addEventListener('timeupdate', syncPlayer);
+      audio?.addEventListener('play', () => {
+        disc?.classList.add('playing');
+        player?.classList.add('is-playing');
+        updatePlayButton(true);
+      });
+      audio?.addEventListener('pause', () => {
+        disc?.classList.remove('playing');
+        player?.classList.remove('is-playing');
+        updatePlayButton(false);
+      });
+      audio?.addEventListener('ended', () => {
+        disc?.classList.remove('playing');
+        player?.classList.remove('is-playing');
+        if (range) range.value = '0';
+        updatePlayButton(false);
+        syncPlayer();
+      });
+      play?.addEventListener('click', async () => {
+        if (!audio) return;
+        try {
+          if (audio.paused) await audio.play();
+          else audio.pause();
+        } catch (error) {
+          console.error('Audio tidak dapat diputar:', error);
+        }
+      });
+      range?.addEventListener('input', () => {
+        if (audio) audio.currentTime = Number(range.value);
+        syncPlayer();
+      });
+      cover?.addEventListener('error', () => {
+        cover.src = 'assets/class-photo.png';
+      });
+
+      const goToStudent = direction => {
+        const index = list.findIndex(item => item.id === id);
+        if (index < 0 || !list.length) return;
+        const next = list[(index + direction + list.length) % list.length];
+        window.location.href = `profil-siswa.html?id=${encodeURIComponent(next.id)}`;
+      };
+      document.getElementById('profilePlayerPrev')?.addEventListener('click', () => goToStudent(-1));
+      document.getElementById('profilePlayerNext')?.addEventListener('click', () => goToStudent(1));
+
+      syncPlayer();
+    })();
+  </script>
+</body>
+</html>

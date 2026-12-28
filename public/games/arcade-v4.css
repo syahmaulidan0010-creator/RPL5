@@ -1,0 +1,264 @@
+/* RPL5 ARCADE V4 — WHITE / BLUE PROFESSIONAL GAME UI */
+.game-overlay {
+  background: rgba(235, 243, 250, .90) !important;
+  backdrop-filter: blur(22px) saturate(1.06) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(1.06) !important;
+}
+
+.game-dashboard {
+  color: #173b5b !important;
+  border: 1px solid rgba(22, 100, 165, .16) !important;
+  background: #ffffff !important;
+  box-shadow: 0 35px 100px rgba(20, 69, 108, .18), 0 0 0 1px rgba(255,255,255,.96) inset !important;
+}
+
+.game-dashboard::before {
+  background-image:
+    linear-gradient(rgba(22, 105, 173, .028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(22, 105, 173, .028) 1px, transparent 1px) !important;
+  background-size: 24px 24px !important;
+  opacity: 1 !important;
+}
+
+.game-dashboard-header,
+.game-main,
+.game-stage,
+.game-dashboard-footer { position: relative; z-index: 2; }
+
+.game-dashboard-header h2,
+.game-dashboard-header h2 em,
+.game-home-intro strong,
+.game-stage-title,
+.game-result strong { color: #102f4a !important; }
+
+.game-dashboard-header h2 em {
+  background: linear-gradient(90deg, #0f5e9e, #2787cf) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+}
+
+.game-dashboard-header p,
+.game-home-intro p,
+.game-home-kicker,
+.game-eyebrow,
+.game-stage-subtitle,
+.game-score-row span,
+.level-toolbar-label,
+.level-toolbar-meta,
+.game-card small,
+.game-card-meta,
+.game-dashboard-footer,
+.learning-index,
+.learning-lab-head p,
+.learning-detail,
+.game-arena-intro small,
+.game-result small {
+  color: #657f94 !important;
+}
+
+.game-status-strip,
+.game-stage-head,
+.game-level-toolbar {
+  border: 1px solid rgba(27, 105, 166, .12) !important;
+  background: #f8fbfe !important;
+  box-shadow: 0 8px 22px rgba(36, 99, 145, .05), inset 0 1px 0 #fff !important;
+}
+
+.game-status-strip span {
+  color: #547188 !important;
+  background: #eef6fc !important;
+  border: 1px solid rgba(32, 112, 178, .07) !important;
+}
+
+.game-card,
+.game-card-featured {
+  color: #173d5d !important;
+  border: 1px solid rgba(25, 106, 170, .14) !important;
+  background: linear-gradient(145deg, #ffffff 0%, #f7fbff 100%) !important;
+  box-shadow: 0 18px 45px rgba(30, 89, 132, .08), inset 0 1px 0 #fff !important;
+}
+
+.game-card-icon {
+  border: 1px solid rgba(31, 115, 186, .14) !important;
+  background: linear-gradient(145deg, #ffffff 0%, #edf7ff 100%) !important;
+  box-shadow: inset 0 1px 0 #fff, 0 12px 32px rgba(27, 102, 163, .08) !important;
+}
+.game-card-icon svg { stroke: #166fb6 !important; }
+.game-icon-number text { fill: #166fb6 !important; }
+.game-card strong,
+.game-card-action { color: #173f60 !important; }
+.game-card-action b,
+.game-card-stats b { color: #0f70bd !important; }
+.game-card-tag,
+.game-card-stats span,
+.game-card-meta b {
+  color: #54748d !important;
+  border-color: rgba(36, 110, 175, .10) !important;
+  background: #f5faff !important;
+}
+
+.level-chip {
+  color: #57748a !important;
+  border-color: rgba(34, 111, 177, .13) !important;
+  background: #ffffff !important;
+}
+.level-chip:hover:not(:disabled) {
+  color: #0d62a6 !important;
+  border-color: rgba(29, 116, 190, .30) !important;
+  background: #f4faff !important;
+}
+.level-chip.is-active {
+  color: #ffffff !important;
+  border-color: #126fba !important;
+  background: linear-gradient(180deg, #2c96e3, #116fbd) !important;
+  box-shadow: 0 8px 20px rgba(25, 113, 185, .18), inset 0 1px 0 rgba(255,255,255,.3) !important;
+}
+
+.game-arena,
+.code-arena,
+.number-arena {
+  position: relative !important;
+  overflow: hidden !important;
+  border: 1px solid rgba(31, 110, 176, .13) !important;
+  background: linear-gradient(180deg, #ffffff 0%, #f7fbfe 100%) !important;
+  box-shadow: 0 18px 50px rgba(31, 91, 135, .08), inset 0 1px 0 #fff !important;
+}
+
+.game-arena::before {
+  background:
+    linear-gradient(rgba(24, 112, 182, .028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(24, 112, 182, .028) 1px, transparent 1px),
+    radial-gradient(circle at 50% 45%, rgba(43, 139, 218, .08), transparent 28%) !important;
+  background-size: 26px 26px, 26px 26px, auto !important;
+}
+
+.game-arena-corner { color: rgba(26, 91, 139, .46) !important; }
+.game-combo { color: #6a8295 !important; }
+.game-combo b { color: #0d619f !important; }
+.game-combo.is-hot { color: #216f9e !important; text-shadow: 0 0 15px rgba(68, 157, 219, .16) !important; }
+
+.code-level-badge,
+.number-level-badge {
+  border: 1px solid rgba(30, 111, 181, .14) !important;
+  background: rgba(255,255,255,.94) !important;
+  color: #246f9f !important;
+  box-shadow: 0 7px 18px rgba(31, 95, 144, .06) !important;
+}
+
+.game-progress,
+.hunt-progress {
+  background: #e5eef5 !important;
+  border: 1px solid rgba(33, 106, 169, .06) !important;
+  height: 5px !important;
+}
+.game-progress span,
+.hunt-progress span {
+  background: linear-gradient(90deg, #54b2f2, #1374bf) !important;
+  box-shadow: 0 0 12px rgba(34, 132, 207, .20) !important;
+}
+.game-progress.is-danger span,
+.hunt-progress.is-danger span { background: linear-gradient(90deg, #e39494, #c85e5e) !important; }
+
+.game-time-footer {
+  z-index: 11 !important;
+  background: rgba(255,255,255,.96) !important;
+  border: 1px solid rgba(28, 105, 169, .11) !important;
+  box-shadow: 0 8px 20px rgba(28, 93, 139, .07) !important;
+}
+.game-time-footer span,
+.game-time-footer small { color: #698398 !important; }
+.game-time-footer b {
+  color: #0c609b !important;
+  min-width: 52px !important;
+  text-align: right !important;
+  font-variant-numeric: tabular-nums !important;
+}
+
+.game-arena-intro,
+.game-result {
+  z-index: 20 !important;
+  background: rgba(255,255,255,.94) !important;
+  border: 1px solid rgba(28, 106, 170, .11) !important;
+  box-shadow: 0 25px 65px rgba(29, 91, 134, .10) !important;
+}
+.game-arena-intro > span,
+.game-result > span { color: #2d76a7 !important; }
+
+.game-primary {
+  border: 1px solid #146fb7 !important;
+  color: #ffffff !important;
+  background: linear-gradient(180deg, #2d97e3, #126fba) !important;
+  box-shadow: 0 10px 24px rgba(24, 112, 185, .18), inset 0 1px 0 rgba(255,255,255,.28) !important;
+}
+.game-primary.game-secondary {
+  color: #235778 !important;
+  border-color: rgba(37, 108, 169, .13) !important;
+  background: #ffffff !important;
+  box-shadow: 0 8px 19px rgba(30, 89, 132, .06) !important;
+}
+
+.code-target {
+  z-index: 7 !important;
+  border: 2px solid #1681ce !important;
+  background: radial-gradient(circle at 35% 28%, #ffffff 0%, #f4fbff 42%, transparent 43%), linear-gradient(145deg, #ffffff 0%, #d8efff 100%) !important;
+  color: #11659f !important;
+  box-shadow: 0 0 0 7px rgba(28, 130, 207, .06), 0 18px 42px rgba(30, 102, 159, .13), inset 0 1px 0 #fff !important;
+}
+.code-target:hover {
+  color: #0b5c94 !important;
+  box-shadow: 0 0 0 9px rgba(28, 130, 207, .08), 0 22px 48px rgba(30, 102, 159, .16), inset 0 1px 0 #fff !important;
+}
+
+.number-arena { padding-bottom: 84px !important; }
+.number-board { z-index: 4 !important; position: relative !important; }
+.number-tile {
+  border: 1px solid rgba(31, 108, 172, .12) !important;
+  background: linear-gradient(145deg, #ffffff, #f1f8fd) !important;
+  color: #284d67 !important;
+  box-shadow: inset 0 1px 0 #fff, 0 8px 22px rgba(31, 95, 146, .06) !important;
+}
+.number-tile:hover {
+  color: #0e639f !important;
+  border-color: rgba(27, 118, 193, .28) !important;
+  background: #ffffff !important;
+}
+.number-tile.next {
+  border-color: #1d83d1 !important;
+  background: linear-gradient(145deg, #ffffff, #def1ff) !important;
+  color: #0d639f !important;
+}
+.number-tile.done { opacity: .18 !important; }
+.number-tile.wrong { border-color: rgba(204, 90, 90, .42) !important; background: #fff7f7 !important; }
+.hunt-readout { color: #648095 !important; }
+.hunt-readout b { color: #0e619c !important; }
+
+.learning-lab {
+  border-color: rgba(35, 111, 177, .13) !important;
+  background: linear-gradient(155deg, #ffffff, #f3f9fd) !important;
+}
+.learning-card {
+  background: #ffffff !important;
+  border-color: rgba(35, 111, 177, .10) !important;
+}
+.learning-card-icon {
+  background: #edf7ff !important;
+  color: #1476c3 !important;
+}
+.learning-card h4 { color: #153e5e !important; }
+.learning-card > p { color: #667f95 !important; }
+.learning-card summary { color: #116fb9 !important; }
+.learning-detail pre { background: #123b5f !important; color: #eaf6ff !important; }
+
+@media (max-width: 760px) {
+  .game-dashboard { width: 100%; }
+  .game-arena { min-height: 470px !important; }
+  .game-time-footer { left: 14px !important; bottom: 34px !important; }
+}
+
+@media (max-width: 480px) {
+  .game-time-footer b { min-width: 48px !important; font-size: .76rem !important; }
+  .game-time-footer span,
+  .game-time-footer small { font-size: .37rem !important; }
+  .game-arena { min-height: 430px !important; }
+}

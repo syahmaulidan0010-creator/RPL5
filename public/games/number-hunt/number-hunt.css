@@ -1,0 +1,124 @@
+/* =========================================================
+   NUMBER HUNT — gameplay styling
+   ========================================================= */
+.number-arena {
+  padding: 72px 26px 30px;
+  isolation: isolate;
+}
+
+.number-arena::before {
+  background:
+    radial-gradient(circle at 50% 43%, rgba(120, 190, 244, .14), transparent 26%),
+    radial-gradient(circle at 82% 25%, rgba(92, 153, 211, .06), transparent 22%),
+    linear-gradient(180deg, rgba(255,255,255,.022), transparent 35%, rgba(20, 87, 133, .035));
+}
+
+.number-board {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(var(--hunt-columns, 5), minmax(0, 1fr));
+  gap: 10px;
+  width: min(700px, 100%);
+  margin: 0 auto;
+}
+
+.number-tile {
+  position: relative;
+  min-width: 0;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 1px solid rgba(194, 221, 246, .09);
+  border-radius: 16px;
+  background:
+    radial-gradient(circle at 35% 25%, rgba(224, 244, 255, .06), transparent 42%),
+    linear-gradient(145deg, rgba(255,255,255,.045), rgba(71, 133, 183, .025));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.035), 0 10px 26px rgba(0,0,0,.08);
+  color: #deefff;
+  cursor: pointer;
+  font: 800 clamp(.82rem, 1.7vw, 1rem)/1 Manrope, sans-serif;
+  transition: transform .18s ease, border-color .18s ease, background .18s ease, opacity .18s ease, box-shadow .18s ease;
+}
+
+.number-tile::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(228,245,255,.08), transparent 45%);
+  pointer-events: none;
+}
+
+.number-tile:hover {
+  transform: translateY(-3px);
+  border-color: rgba(202, 230, 252, .24);
+  background:
+    radial-gradient(circle at 35% 25%, rgba(224, 244, 255, .10), transparent 46%),
+    rgba(87, 151, 205, .055);
+  box-shadow: 0 14px 30px rgba(0,0,0,.12), 0 0 24px rgba(98, 169, 224, .07);
+}
+
+.number-tile.next {
+  border-color: rgba(213, 240, 255, .46);
+  background:
+    radial-gradient(circle at 35% 25%, rgba(225, 245, 255, .13), transparent 48%),
+    rgba(95, 167, 222, .09);
+  box-shadow:
+    0 0 0 5px rgba(135, 199, 241, .028),
+    0 0 26px rgba(99, 175, 231, .12),
+    inset 0 1px 0 rgba(255,255,255,.08);
+}
+
+.number-tile.done {
+  opacity: .16;
+  transform: scale(.90);
+  pointer-events: none;
+}
+
+.number-tile.wrong {
+  animation: huntShake .24s ease;
+  border-color: rgba(228, 180, 180, .46);
+  background: rgba(110, 46, 52, .10);
+}
+
+@keyframes huntShake {
+  20% { transform: translateX(-4px); }
+  40% { transform: translateX(4px); }
+  60% { transform: translateX(-3px); }
+  80% { transform: translateX(2px); }
+  100% { transform: translateX(0); }
+}
+
+.number-level-badge {
+  top: 42px;
+}
+
+.hunt-readout {
+  position: absolute;
+  z-index: 3;
+  top: 43px;
+  right: 18px;
+  color: #7b99b5;
+  font: 800 .47rem/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .10em;
+}
+
+.hunt-readout b {
+  color: #e5f3ff;
+  font-size: .64rem;
+}
+
+@media (max-width: 760px) {
+  .number-arena { padding: 72px 16px 28px; }
+  .number-board { gap: 8px; }
+  .number-tile { border-radius: 12px; }
+}
+
+@media (max-width: 450px) {
+  .number-board { gap: 6px; }
+  .number-tile { border-radius: 10px; font-size: .74rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .number-tile { transition: none; }
+  .number-tile.wrong { animation: none; }
+}

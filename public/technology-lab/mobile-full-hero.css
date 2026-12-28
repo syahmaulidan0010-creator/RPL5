@@ -1,0 +1,251 @@
+/* =========================================================
+   MOBILE HERO — DESKTOP COMPOSITION, CENTERED
+   Keep the same visual hierarchy as desktop, but collapse
+   the two-column hero into a centered smartphone composition.
+   ========================================================= */
+@media (max-width: 760px) {
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden !important;
+  }
+
+  .tech-page,
+  .tech-section {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .tech-hero {
+    width: 100% !important;
+    min-height: 100svh !important;
+    min-height: 100dvh !important;
+    margin: 0 auto !important;
+    padding: max(104px, env(safe-area-inset-top) + 88px) 20px max(74px, env(safe-area-inset-bottom) + 46px) !important;
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    grid-template-rows: auto minmax(0, 1fr) auto !important;
+    align-items: center !important;
+    justify-items: center !important;
+    gap: 8px !important;
+    overflow: hidden !important;
+    isolation: isolate;
+  }
+
+  /* Desktop-like hero copy, centered for portrait screens. */
+  .tech-hero-copy {
+    width: min(92vw, 620px) !important;
+    max-width: 620px !important;
+    margin: 0 auto !important;
+    position: relative !important;
+    z-index: 7 !important;
+    text-align: center !important;
+    align-self: start !important;
+  }
+
+  .tech-hero .tech-overline {
+    justify-content: center;
+    margin-inline: auto;
+  }
+
+  .tech-hero h1 {
+    width: 100%;
+    max-width: none !important;
+    margin-inline: auto !important;
+    font-size: clamp(3.35rem, 14.8vw, 6rem) !important;
+    line-height: .84 !important;
+    letter-spacing: -.082em !important;
+    text-wrap: balance;
+  }
+
+  .tech-lead {
+    width: min(88vw, 520px) !important;
+    max-width: 520px !important;
+    margin: 22px auto 0 !important;
+    font-size: .78rem !important;
+    line-height: 1.75 !important;
+    color: rgba(187, 198, 214, .84) !important;
+  }
+
+  .tech-hero-actions {
+    justify-content: center !important;
+    flex-wrap: wrap;
+    gap: 16px !important;
+    margin-top: 24px !important;
+  }
+
+  .tech-live {
+    justify-content: center;
+  }
+
+  .omen-status {
+    justify-content: center !important;
+    margin-top: 15px !important;
+    width: 100%;
+  }
+
+  /* Keep the desktop visual to the right in spirit, but center it
+     as the main focal object for portrait screens. */
+  .tech-hero-visual {
+    position: relative !important;
+    inset: auto !important;
+    width: min(96vw, 610px) !important;
+    height: min(88vw, 570px) !important;
+    min-height: 0 !important;
+    margin: -8px auto 0 !important;
+    display: grid !important;
+    place-items: center !important;
+    align-self: center !important;
+    justify-self: center !important;
+    z-index: 3 !important;
+    overflow: visible !important;
+  }
+
+  .tech-hero-image-wrap {
+    position: absolute !important;
+    width: min(94vw, 520px) !important;
+    height: min(94vw, 520px) !important;
+    top: 50% !important;
+    left: 50% !important;
+    right: auto !important;
+    bottom: auto !important;
+    transform: translate(-50%, -48%) scale(1.02) !important;
+    margin: 0 !important;
+    opacity: .16 !important;
+    border-radius: 50%;
+    overflow: hidden;
+    z-index: 0 !important;
+    mix-blend-mode: screen;
+    filter: saturate(.78) contrast(1.1) brightness(.7);
+  }
+
+  .tech-hero-image-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 45%;
+  }
+
+  .tech-hero-image-wrap::after {
+    background:
+      radial-gradient(circle at 50% 48%, transparent 23%, rgba(3,6,13,.2) 43%, rgba(3,6,13,.93) 79%),
+      linear-gradient(180deg, rgba(3,6,13,.24), transparent 44%, rgba(3,6,13,.72));
+  }
+
+  .ai-core-card {
+    position: relative !important;
+    left: auto !important;
+    top: auto !important;
+    width: min(64vw, 355px) !important;
+    max-width: 355px !important;
+    transform: translateZ(0) !important;
+    z-index: 4 !important;
+    opacity: .96 !important;
+  }
+
+  .ai-halo,
+  .ai-orbit {
+    pointer-events: none;
+  }
+
+  .tech-hero-scroll {
+    position: relative !important;
+    left: auto !important;
+    bottom: auto !important;
+    width: 100%;
+    justify-content: center !important;
+    margin: 0 auto !important;
+    align-self: end !important;
+    z-index: 8 !important;
+  }
+
+  .tech-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    background:
+      radial-gradient(circle at 50% 56%, rgba(106, 37, 150, .11), transparent 34%),
+      linear-gradient(180deg, rgba(1,1,8,.08), rgba(1,1,8,.04) 45%, rgba(1,1,8,.62) 100%);
+  }
+}
+
+@media (max-width: 520px) {
+  .tech-hero {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+    gap: 2px !important;
+  }
+
+  .tech-hero-copy {
+    width: min(94vw, 520px) !important;
+  }
+
+  .tech-hero h1 {
+    font-size: clamp(3.05rem, 15.2vw, 4.95rem) !important;
+  }
+
+  .tech-lead {
+    width: min(90vw, 430px) !important;
+    font-size: .72rem !important;
+    line-height: 1.7 !important;
+  }
+
+  .tech-hero-visual {
+    width: 100% !important;
+    height: min(92vw, 470px) !important;
+  }
+
+  .tech-hero-image-wrap {
+    width: min(102vw, 500px) !important;
+    height: min(102vw, 500px) !important;
+    opacity: .15 !important;
+  }
+
+  .ai-core-card {
+    width: min(68vw, 320px) !important;
+  }
+}
+
+@media (max-width: 390px) {
+  .tech-hero {
+    padding-top: max(98px, env(safe-area-inset-top) + 82px) !important;
+    padding-bottom: max(66px, env(safe-area-inset-bottom) + 38px) !important;
+  }
+
+  .tech-hero h1 {
+    font-size: clamp(2.72rem, 14.9vw, 4.2rem) !important;
+    letter-spacing: -.075em !important;
+  }
+
+  .tech-lead {
+    margin-top: 18px !important;
+    width: 92vw !important;
+    font-size: .69rem !important;
+  }
+
+  .tech-hero-actions {
+    margin-top: 19px !important;
+  }
+
+  .tech-hero-visual {
+    height: min(96vw, 410px) !important;
+    margin-top: 0 !important;
+  }
+
+  .tech-hero-image-wrap {
+    width: 112vw !important;
+    height: 112vw !important;
+    opacity: .14 !important;
+  }
+
+  .ai-core-card {
+    width: min(72vw, 290px) !important;
+  }
+
+  .tech-hero-scroll {
+    font-size: .47rem !important;
+  }
+}

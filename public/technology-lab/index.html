@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#03060d">
+  <meta name="description" content="Technology Lab — eksplorasi AI, komputasi, dan masa depan teknologi untuk RPL 5.">
+  <title>Technology Lab — RPL 5</title>
+  <link rel="icon" href="../assets/favicon.ico" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="technology.css">
+  <link rel="stylesheet" href="abyss-overrides.css">
+  <link rel="stylesheet" href="neural-cables.css">
+  <link rel="stylesheet" href="mobile-full-hero.css">
+</head>
+<body>
+<div class="tech-cursor" aria-hidden="true"></div>
+  <canvas id="techField" aria-hidden="true"></canvas>
+  <canvas id="techSuctionField" aria-hidden="true"></canvas>
+  <canvas id="blackHoleField" aria-hidden="true"></canvas>
+  <div class="tech-grain" aria-hidden="true"></div>
+  <div class="tech-vignette" aria-hidden="true"></div>
+  <div class="omen-layer" aria-hidden="true">
+    <div class="omen-aurora aurora-a"></div>
+    <div class="omen-aurora aurora-b"></div>
+    <div class="omen-blackhole" aria-hidden="true">
+      <div class="blackhole-disk"></div>
+      <div class="blackhole-photon-ring"></div>
+      <div class="blackhole-shadow"></div>
+    </div>
+    <div class="omen-rift rift-a"></div>
+    <div class="omen-rift rift-b"></div>
+    <div class="omen-scanline"></div>
+    <div class="omen-frame frame-a"></div>
+    <div class="omen-frame frame-b"></div>
+  </div>
+
+  <header class="tech-header">
+    <a class="tech-brand js-return-home" href="../index.html" aria-label="Kembali ke RPL 5">
+      <span class="tech-brand-mark"><img src="logo-rpl5-circle.png" alt="RPL 5"></span>
+      <span>
+        <b>TECHNOLOGY LAB</b>
+        <small>RPL 5 / SMK INFORMATIKA SUMEDANG</small>
+      </span>
+    </a>
+    <a class="tech-back js-return-home" href="../index.html">
+      <span class="tech-back-line"></span>
+      <span class="tech-back-label">KEMBALI KE BERANDA</span>
+    </a>
+  </header>
+
+  <main class="tech-page">
+    <section class="tech-hero tech-section" id="top">
+      <div class="tech-hero-copy reveal-tech">
+        <span class="tech-overline"><i></i> SECRET ACCESS / 02</span>
+        <h1>THE <span>AI</span><br>FRONTIER.</h1>
+        <p class="tech-lead">
+          Ruang eksplorasi teknologi RPL 5 — tempat artificial intelligence, data,
+          software, dan ide manusia bertemu untuk membentuk cara baru dalam mencipta.
+        </p>
+        <div class="tech-hero-actions">
+          <a class="tech-primary" href="#ai-core">EXPLORE AI</a>
+          <div class="tech-live">
+            <span class="tech-live-dot"></span>
+            SYSTEM ONLINE
+          </div>
+        </div>
+        <div class="omen-status" aria-hidden="true">
+          <span>UNIDENTIFIED SIGNAL</span>
+          <i></i>
+          <span>OBSERVATION ACTIVE</span>
+        </div>
+      </div>
+
+      <div class="tech-hero-visual reveal-tech delay-1" aria-hidden="true">
+        <div class="ai-halo halo-one"></div>
+        <div class="ai-halo halo-two"></div>
+        <div class="ai-orbit orbit-a"></div>
+        <div class="ai-orbit orbit-b"></div>
+        <div class="ai-orbit orbit-c"></div>
+        <div class="ai-core-card">
+          <div class="ai-core-grid"></div>
+          <div class="ai-core-glow"></div>
+          <div class="ai-core-ring ring-a"></div>
+          <div class="ai-core-ring ring-b"></div>
+          <div class="ai-core-ring ring-c"></div>
+          <div class="ai-core-center">
+            <span>AI</span>
+            <i class="ai-eye" aria-hidden="true"><b></b></i>
+          </div>
+          <span class="ai-node n1"></span>
+          <span class="ai-node n2"></span>
+          <span class="ai-node n3"></span>
+          <span class="ai-node n4"></span>
+          <span class="ai-node n5"></span>
+          <span class="ai-label l1">DATA</span>
+          <span class="ai-label l2">MODEL</span>
+          <span class="ai-label l3">VISION</span>
+          <span class="ai-label l4">CODE</span>
+        </div>
+        <div class="tech-hero-image-wrap">
+          <img src="../assets/hero-robot-galaxy.webp" alt="Robot futuristik RPL 5">
+        </div>
+      </div>
+
+      <div class="tech-hero-scroll reveal-tech delay-2">
+        <span>SCROLL TO ENTER</span>
+        <span class="scroll-line"><i></i></span>
+      </div>
+    </section>
+
+    <section class="tech-section tech-intro" id="ai-core">
+<div class="tech-split">
+        <div class="reveal-tech">
+          <span class="tech-overline"><i></i> ARTIFICIAL INTELLIGENCE</span>
+          <h2>AI bukan sekadar<br><em>mesin yang menjawab.</em></h2>
+        </div>
+        <div class="intro-copy reveal-tech delay-1">
+          <p class="large-copy">
+            Artificial Intelligence adalah bidang komputasi yang membuat sistem mampu
+            mengenali pola, menghasilkan prediksi, memahami bahasa, menganalisis gambar,
+            dan membantu manusia mengambil keputusan berdasarkan data.
+          </p>
+          <p>
+            Pada praktiknya, AI lahir dari kombinasi data, algoritma, komputasi, dan
+            proses evaluasi. Model dilatih untuk menemukan pola, lalu digunakan untuk
+            menghasilkan output ketika menerima input baru.
+          </p>
+        </div>
+      </div>
+
+      <div class="tech-flow reveal-tech delay-2">
+        <div class="flow-line"></div>
+        <article class="flow-step">
+          <span>01</span>
+          <strong>DATA</strong>
+          <p>Kumpulan informasi menjadi bahan untuk mengenali pola.</p>
+        </article>
+        <article class="flow-step">
+          <span>02</span>
+          <strong>MODEL</strong>
+          <p>Algoritma mempelajari hubungan di dalam data.</p>
+        </article>
+        <article class="flow-step">
+          <span>03</span>
+          <strong>INFERENCE</strong>
+          <p>Model memproses input baru dan menghasilkan output.</p>
+        </article>
+        <article class="flow-step">
+          <span>04</span>
+          <strong>FEEDBACK</strong>
+          <p>Hasil dievaluasi agar sistem dapat terus diperbaiki.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="tech-section tech-neural" id="neural">
+<div class="neural-heading reveal-tech">
+        <span class="tech-overline"><i></i> THE NEURAL LAYER</span>
+        <h2>Di balik layar,<br><em>jutaan pola bergerak.</em></h2>
+      </div>
+
+      <div class="neural-stage reveal-tech delay-1">
+        <div class="neural-grid"></div>
+        <div class="neural-connection c1"></div>
+        <div class="neural-connection c2"></div>
+        <div class="neural-connection c3"></div>
+        <div class="neural-connection c4"></div>
+        <div class="neural-node-set set-a">
+          <i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <div class="neural-node-set set-b">
+          <i></i><i></i><i></i><i></i>
+        </div>
+        <div class="neural-node-set set-c">
+          <i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <div class="neural-core">
+          <div class="core-scanline" aria-hidden="true"></div>
+          <div class="omega-suction-core" aria-hidden="true"><i></i><b></b><span></span><em></em></div>
+          <span class="core-caption">NEURAL ENGINE / OMEGA</span>
+          <strong aria-label="Neural singularity">∞</strong>
+          <div class="core-process" aria-label="AI process states">
+            <span class="process-node process-learning"><i></i><b>LEARNING</b><em>ADAPT</em><small>87%</small><span class="process-bars"><i></i><i></i><i></i><i></i></span></span>
+            <span class="process-node process-pattern"><i></i><b>PATTERN</b><em>MAP</em><small>64%</small><span class="process-bars"><i></i><i></i><i></i><i></i></span></span>
+            <span class="process-node process-probability"><i></i><b>PROBABILITY</b><em>TRACE</em><small>92%</small><span class="process-bars"><i></i><i></i><i></i><i></i></span></span>
+          </div>
+          <div class="core-hud" aria-hidden="true">
+            <span>LATENT FIELD</span><b></b><span>PREDICTIVE STATE</span>
+          </div>
+          <div class="core-warning" aria-hidden="true"><i></i><span>ANOMALY</span></div>
+        </div>
+        <span class="neural-packet p1"></span>
+        <span class="neural-packet p2"></span>
+        <span class="neural-packet p3"></span>
+      </div>
+
+      <div class="neural-notes reveal-tech delay-2">
+        <div>
+          <span>01</span>
+          <p>Model tidak “menghafal dunia” seperti manusia. Model belajar representasi statistik dari data.</p>
+        </div>
+        <div>
+          <span>02</span>
+          <p>Semakin kompleks tugas dan model, semakin penting kualitas data, evaluasi, dan pengawasan manusia.</p>
+        </div>
+        <div>
+          <span>03</span>
+          <p>Output AI tetap perlu dipahami sebagai hasil komputasi yang dapat keliru atau bias.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="tech-section tech-pillars" id="technology">
+<div class="pillars-heading reveal-tech">
+        <span class="tech-overline"><i></i> TECHNOLOGY STACK</span>
+        <h2>AI bertemu<br><em>seluruh ekosistem.</em></h2>
+      </div>
+
+      <div class="pillar-grid">
+        <article class="pillar-card tilt-card reveal-tech">
+          <span class="pillar-number">01</span>
+          <div class="pillar-icon icon-code"><b>&lt;/&gt;</b></div>
+          <h3>Software</h3>
+          <p>Frontend, backend, API, automation, dan aplikasi yang mengubah model menjadi produk nyata.</p>
+          <div class="pillar-tags"><span>WEB</span><span>API</span><span>APP</span></div>
+        </article>
+        <article class="pillar-card tilt-card reveal-tech delay-1">
+          <span class="pillar-number">02</span>
+          <div class="pillar-icon icon-data"><b>DB</b></div>
+          <h3>Data</h3>
+          <p>Struktur data, database, pipeline, dan evaluasi adalah fondasi agar sistem bekerja secara konsisten.</p>
+          <div class="pillar-tags"><span>SQL</span><span>DATA</span><span>ETL</span></div>
+        </article>
+        <article class="pillar-card tilt-card reveal-tech delay-2">
+          <span class="pillar-number">03</span>
+          <div class="pillar-icon icon-vision"><b>◎</b></div>
+          <h3>Computer Vision</h3>
+          <p>Komputer belajar mengekstrak informasi dari foto, video, objek, wajah, dan lingkungan visual.</p>
+          <div class="pillar-tags"><span>IMAGE</span><span>VIDEO</span><span>VISION</span></div>
+        </article>
+        <article class="pillar-card tilt-card reveal-tech delay-3">
+          <span class="pillar-number">04</span>
+          <div class="pillar-icon icon-language"><b>NLP</b></div>
+          <h3>Language AI</h3>
+          <p>Sistem memproses bahasa untuk pencarian, ringkasan, klasifikasi, percakapan, dan generative AI.</p>
+          <div class="pillar-tags"><span>TEXT</span><span>LLM</span><span>CHAT</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="tech-section tech-everyday" id="everyday">
+<div class="everyday-head reveal-tech">
+        <div>
+          <span class="tech-overline"><i></i> INVISIBLE INTELLIGENCE</span>
+          <h2>AI sudah ada<br><em>di sekitar kita.</em></h2>
+        </div>
+        <p>Teknologi terasa paling kuat ketika berjalan di belakang layar dan menyatu dengan kebiasaan sehari-hari.</p>
+      </div>
+
+      <div class="signal-board reveal-tech delay-1">
+        <div class="signal-topline">
+          <span>SIGNAL MAP / LIVE</span>
+          <span>RPL5 / AI-04</span>
+        </div>
+        <div class="signal-grid">
+          <article><span>01</span><strong>RECOMMENDATION</strong><p>Memperkirakan konten, musik, atau produk yang relevan dari pola interaksi.</p></article>
+          <article><span>02</span><strong>TRANSLATION</strong><p>Mengubah satu bahasa ke bahasa lain dengan model yang memproses konteks.</p></article>
+          <article><span>03</span><strong>VISION</strong><p>Mengenali objek, teks, dan fitur visual dari gambar atau video.</p></article>
+          <article><span>04</span><strong>ASSISTANT</strong><p>Membantu menulis, merangkum, mencari pola, dan mengeksplorasi ide.</p></article>
+        </div>
+        <div class="signal-beam"></div>
+      </div>
+    </section>
+
+    <section class="tech-section tech-rpl" id="rpl-ai">
+<div class="rpl-ai-copy reveal-tech">
+        <span class="tech-overline"><i></i> BUILD THE FUTURE</span>
+        <h2>Belajar coding.<br><em>Lalu belajar membuatnya cerdas.</em></h2>
+        <p>
+          Keahlian software development tetap menjadi dasar. AI memperluas kemampuan itu:
+          mengotomatisasi proses, mengolah data, membantu debugging, membuat prototipe,
+          dan membuka bentuk interaksi baru.
+        </p>
+      </div>
+
+      <div class="future-console reveal-tech delay-1 eye-lab-console">
+        <div class="console-topbar">
+          <div class="console-dots"><i></i><i></i><i></i></div>
+          <span class="console-rpl5"><img src="logo-rpl5-circle.png" alt="RPL 5"></span>
+          <span>LIVE</span>
+        </div>
+        <div class="console-body console-body-eye">
+          <div class="console-monitor robot-monitor">
+            <div class="robot-scan-grid" aria-hidden="true"></div>
+            <div class="robot-glow" aria-hidden="true"></div>
+            <div class="robot-halo halo-back" aria-hidden="true"></div>
+            <div class="robot-face-frame" aria-hidden="true">
+              <i class="face-plate plate-left"></i>
+              <i class="face-plate plate-right"></i>
+              <i class="face-brow brow-left"></i>
+              <i class="face-brow brow-right"></i>
+              <i class="face-jaw jaw-left"></i>
+              <i class="face-jaw jaw-right"></i>
+              <span class="face-line line-left"></span>
+              <span class="face-line line-right"></span>
+              <span class="face-node node-left"></span>
+              <span class="face-node node-right"></span>
+            </div>
+
+            <div class="monitor-core robot-core" aria-label="R5 training watcher">
+              <div class="core-serial" aria-hidden="true">R5 // WATCHER UNIT</div>
+              <div class="horror-eye" aria-hidden="true">
+                <span class="eye-aura"></span>
+                <span class="eye-socket">
+                  <span class="eye-lid eye-lid-top"></span>
+                  <span class="eye-ball">
+                    <span class="eye-iris">
+                      <span class="eye-radial"></span>
+                      <span class="eye-pupil">
+                        <span class="eye-glint"></span>
+                        <span class="eye-glint-small"></span>
+                      </span>
+                    </span>
+                  </span>
+                  <span class="eye-lid eye-lid-bottom"></span>
+                </span>
+                <span class="eye-tear left"></span>
+                <span class="eye-tear right"></span>
+                <span class="eye-mark">RPL5</span>
+              </div>
+              <div class="robot-status" aria-hidden="true">
+                <span>TRAINING</span>
+                <b>98.4%</b>
+              </div>
+              <span class="robot-scanline" aria-hidden="true"></span>
+              <span class="robot-warning" aria-hidden="true"><i></i> OBSERVER ACTIVE</span>
+            </div>
+
+            <div class="robot-circuit circuit-a" aria-hidden="true"></div>
+            <div class="robot-circuit circuit-b" aria-hidden="true"></div>
+            <div class="robot-circuit circuit-c" aria-hidden="true"></div>
+            <div class="robot-circuit circuit-d" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tech-section tech-future" id="future">
+      <div class="future-bg-word">FUTURE</div>
+      <div class="future-content reveal-tech">
+        <span class="tech-overline"><i></i> FINAL TRANSMISSION</span>
+        <h2>Teknologi berubah.<br><em>Rasa ingin tahu jangan.</em></h2>
+        <p>
+          Masa depan bukan hanya tentang seberapa pintar sebuah mesin. Masa depan dibentuk
+          oleh orang yang memahami teknologi, mempertanyakan hasilnya, dan tetap memegang
+          kendali atas keputusan yang dibuat dengannya.
+        </p>
+        <a class="tech-primary js-return-home" href="../index.html">RETURN TO RPL 5</a>
+      </div>
+      <div class="future-orbit orbit-big"><i></i></div>
+      <div class="future-orbit orbit-small"><i></i></div>
+    </section>
+  </main>
+
+  <footer class="tech-footer">
+    <span>RPL 5 / TECHNOLOGY LAB</span>
+    <span>EXPLORE • BUILD • LEARN</span>
+    <span>© 2026</span>
+  </footer>
+
+  <script src="tech-suction.js"></script>
+  <script src="technology.js"></script>
+  <script src="abyss-blackhole.js"></script>
+  <script src="neural-cables.js"></script>
+</body>
+</html>

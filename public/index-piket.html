@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0B1F3A">
+
+    <title>Jadwal Piket — RPL 5</title>
+
+    <link rel="icon" href="assets/favicon.ico" sizes="any">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/extra-pages.css">
+</head>
+
+<body>
+
+    <!-- ==================== BACKGROUND ==================== -->
+
+    <canvas
+        id="webglBg"
+        data-theme="light"
+        aria-hidden="true">
+    </canvas>
+
+    <div class="glass-bg" aria-hidden="true">
+
+        <div class="glass-blob glass-blob-1"></div>
+        <div class="glass-blob glass-blob-2"></div>
+        <div class="glass-blob glass-blob-3"></div>
+        <div class="glass-blob glass-blob-4"></div>
+
+        <div class="glass-pane glass-pane-1"></div>
+        <div class="glass-pane glass-pane-2"></div>
+
+    </div>
+
+
+    <!-- ==================== HEADER ==================== -->
+
+    <header class="site-header" id="top">
+
+        <nav
+            class="navbar container"
+            aria-label="Navigasi utama">
+
+            <!-- Brand -->
+
+            <a
+                class="brand"
+                href="index.html#home"
+                aria-label="Beranda RPL 5" onclick="try{sessionStorage.setItem('rpl5-returning-from-page','1')}catch{}">
+
+                <span class="brand-logos">
+
+                    <img
+                        src="assets/logo-rpl5.png"
+                        alt="Logo RPL 5"
+                        class="brand-logo-rpl">
+
+                    <span
+                        class="brand-logo-divider"
+                        aria-hidden="true">
+                    </span>
+
+                    <img
+                        src="assets/logo-smk.png"
+                        alt="Logo SMK Informatika Sumedang"
+                        class="brand-logo-smk">
+
+                </span>
+
+                <span>RPL 5</span>
+
+            </a>
+
+
+            <!-- Navigation -->
+
+            <div
+                class="nav-menu"
+                id="navMenu">
+
+                <a href="index.html#home" onclick="try{sessionStorage.setItem('rpl5-returning-from-page','1')}catch{}">
+                    Beranda
+                </a>
+
+                <a href="index.html#about" onclick="try{sessionStorage.setItem('rpl5-returning-from-page','1')}catch{}">
+                    Tentang
+                </a>
+
+                <a href="index.html#students" onclick="try{sessionStorage.setItem('rpl5-returning-from-page','1')}catch{}">
+                    Siswa
+                </a>
+
+                <a href="index-piket.html">
+                    Jadwal Piket
+                </a>
+
+                <a href="index-pelajaran.html">
+                    Jadwal Pelajaran
+                </a>
+
+            </div>
+
+
+            <!-- Mobile Menu -->
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Buka menu"
+                aria-expanded="false">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ==================== MAIN ==================== -->
+
+    <main class="page-detail">
+
+        <div class="detail-shell">
+
+            <!-- Back -->
+
+            <a
+                class="detail-back"
+                href="index.html#about" onclick="try{sessionStorage.setItem('rpl5-returning-from-page','1')}catch{}">
+
+                ← Kembali ke Tentang
+
+            </a>
+
+
+            <!-- ==================== TITLE ==================== -->
+
+            <section
+                class="section-heading reveal"
+                style="margin-top: 28px;">
+
+                <div>
+
+                    <p class="eyebrow">
+                        INFORMASI KELAS
+                    </p>
+
+                    <h1
+                        style="
+                            font: 800 clamp(2.4rem, 6vw, 5rem)/.96 Manrope;
+                            letter-spacing: -.065em;
+                            color: var(--navy-900);
+                            margin: 0;
+                        ">
+                        Jadwal Piket
+                    </h1>
+
+                </div>
+
+
+                <p class="schedule-intro">
+                    Pembagian tugas piket harian kelas RPL 5. dan pengambilan mbg
+                </p>
+
+            </section>
+
+
+            <!-- ==================== TABLE ==================== -->
+
+            <div class="schedule-table-wrap">
+
+                <table class="schedule-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Hari
+                            </th>
+
+                            <th>
+                                Petugas Piket
+                            </th>
+
+                            <th>
+                                <p>Ambil mbg dan</p>
+                                <p>pulangkan kembali ompreng</p>
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+                        <!-- ==================== SENIN ==================== -->
+
+                        <tr>
+
+                            <td>
+                                <strong>
+                                    Senin
+                                </strong>
+                            </td>
+
+                            <td>
+                                M. Abdul Aziz<br>
+                                Adam Maulana<br>
+                                Evi<br>
+                                Azmi F.S<br>
+                                Sani T<br>
+                                Raka R<br>
+                                Nurmala P
+                            </td>
+
+                            <td class="schedule-placeholder">
+                                abdul<br>
+                                adam<br>
+                                rifaldy<br>
+                                raka<br>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- ==================== SELASA ==================== -->
+
+                        <tr>
+
+                            <td>
+                                <strong>
+                                    Selasa
+                                </strong>
+                            </td>
+
+                            <td>
+                                Zahra R.S<br>
+                                M. Fikri H<br>
+                                M. Syahrul M<br>
+                                Rizky A<br>
+                                Alif A<br>
+                                Iqbal W.D<br>
+                                Raiysa F.K
+                            </td>
+
+                            <td class="schedule-placeholder">
+                                syahrul<br>
+                                rizky<br>
+                                fikri<br>
+                                alif<br>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- ==================== RABU ==================== -->
+
+                        <tr>
+
+                            <td>
+                                <strong>
+                                    Rabu
+                                </strong>
+                            </td>
+
+                            <td>
+                                Nasira I.S<br>
+                                Syfa R.W<br>
+                                Arfa F.N<br>
+                                Sinta P.C<br>
+                                Dani S<br>
+                                Deby K.P<br>
+                            </td>
+
+                            <td class="schedule-placeholder">
+                                arfa<br>
+                                dani<br>
+                                iqbal<br>
+                                azmi<br>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- ==================== KAMIS ==================== -->
+
+                        <tr>
+
+                            <td>
+                                <strong>
+                                    Kamis
+                                </strong>
+                            </td>
+
+                            <td>
+                                Reihan R.K<br>
+                                Eki F.S<br>
+                                Lisna N<br>
+                                Nabil P.H<br>
+                                Wiraja K<br>
+                                Ikke A
+                            </td>
+
+                            <td class="schedule-placeholder">
+                                reaihan<br>
+                                eki<br>
+                                nabil<br>
+                                wiraja<br>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- ==================== JUMAT ==================== -->
+
+                        <tr>
+
+                            <td>
+                                <strong>
+                                    Jumat
+                                </strong>
+                            </td>
+
+                            <td>
+                                Sandi R<br>
+                                Aprillani R.P<br>
+                                Galih A.N<br>
+                                Rifaldy A.N<br>
+                                M. Hijran A<br>
+                                Fauzi A.P<br>
+                                Alea N.A
+                            </td>
+
+                            <td class="schedule-placeholder">
+                                sandy<br>
+                                galih<br>
+                                hijran<br>
+                                fauzi<br>
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- ==================== NOTE ==================== -->
+
+            <h5>
+            <p class="schedule-note">
+                Catatan: daftar petugas piket dan pengambilan mbg disusun berdasarkan
+                pembagian hari kelas RPL 5. awas jangan pada kabur saat melaksanakan piket denda 50rb
+            </p>
+            </h5>  
+
+        </div>
+
+    </main>
+
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+
+    <script src="js/webgl-background.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
