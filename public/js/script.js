@@ -54,12 +54,6 @@ document.addEventListener("DOMContentLoaded", () => {
     }, { threshold: 0.15, rootMargin: "-24% 0px -62% 0px" });
     navSections.forEach(section => navObserver.observe(section));
   }
-
-  const figmaLink = $("[data-figma-link]");
-  figmaLink?.addEventListener("click", () => {
-    const note = $(".figma-note");
-    if (note) note.classList.remove("is-active");
-  });
   backTop?.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
   const revealItems = $$(".reveal");

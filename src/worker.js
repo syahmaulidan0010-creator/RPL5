@@ -2,7 +2,7 @@
 const VERIFY = "/google5b639a6cd9abc5b3.html";
 
 // Halaman yang didaftarkan ke Google. Halaman biodata siswa sengaja tidak dimasukkan.
-const PAGES = ["/", "/index-piket", "/index-pelajaran", "/figma/", "/technology-lab/"];
+const PAGES = ["/", "/index-piket", "/index-pelajaran"];
 
 export default {
   fetch(request, env) {

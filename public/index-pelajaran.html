@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/extra-pages.css">
     <link href="css/transisi.css?v=20261228k" rel="stylesheet" />
+    <link href="css/nav.css?v=20261228m" rel="stylesheet" />
 </head>
 <body>
   <canvas id="webglBg" data-theme="light" aria-hidden="true"></canvas>
@@ -34,12 +35,16 @@
       </a>
 
       <div class="nav-menu" id="navMenu">
-        <a href="index.html#home" onclick="try{sessionStorage.setItem('rpl5-returning-from-page','1')}catch{}">Beranda</a>
-        <a href="index.html#about" onclick="try{sessionStorage.setItem('rpl5-returning-from-page','1')}catch{}">Tentang</a>
-        <a href="index.html#students" onclick="try{sessionStorage.setItem('rpl5-returning-from-page','1')}catch{}">Siswa</a>
-        <a href="index-piket.html">Jadwal Piket</a>
-        <a href="index-pelajaran.html">Jadwal Pelajaran</a>
-      </div>
+                <a href="index.html#home">Beranda</a>
+                <a href="index.html#about">Tentang</a>
+                <a href="index-pelajaran.html">Mata pelajaran</a>
+                <a href="index-piket.html">Jadwal piket</a>
+                <a href="index.html#students">Siswa</a>
+                <a href="index.html#organization">Organisasi</a>
+                <a href="index.html#gallery">Galeri</a>
+                <a href="index.html#journey">Perjalanan</a>
+                <a href="index.html#contact">Kontak</a>
+            </div>
 
       <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false">
         <span></span><span></span><span></span>
@@ -456,7 +461,8 @@
   </main>
 
   <script src="js/webgl-background.js"></script>
-  <script src="js/script.js"></script>
+  <script src="js/script.js?v=20261228m"></script>
     <script src="js/transisi.js?v=20261228i"></script>
+    <script src="js/nav.js?v=20261228m"></script>
 </body>
 </html>

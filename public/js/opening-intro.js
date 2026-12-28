@@ -8,9 +8,6 @@
       const url = new URL(link.href, location.href);
       if (url.origin !== location.origin || url.pathname === location.pathname) return;
       sessionStorage.setItem('rpl5-returning-from-page', '1');
-      if (url.pathname.includes('/technology-lab/')) {
-        sessionStorage.setItem('rpl5-home-scroll-y', String(Math.round(scrollY)));
-      }
     } catch {}
   }, true);
 
